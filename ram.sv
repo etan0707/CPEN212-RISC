@@ -1,6 +1,8 @@
+
+// SOURCE: CPEN 211 - Slide Set 11 
 module RAM(clk,read_address,write_address,write,din,dout);
-  parameter data_width = 32; 
-  parameter addr_width = 4;
+  parameter data_width = 16; 
+  parameter addr_width = 9;
   parameter filename = "data.txt";
 
   input clk;
@@ -16,8 +18,8 @@ module RAM(clk,read_address,write_address,write,din,dout);
 
   always @ (posedge clk) begin
     if (write)
-      mem[write_address] <= din;
-    dout <= mem[read_address]; // dout doesn't get din in this clock cycle 
+        mem[write_address] <= din;
+        dout <= mem[read_address]; // dout doesn't get din in this clock cycle 
                                // (this is due to Verilog non-blocking assignment "<=")
   end 
 endmodule

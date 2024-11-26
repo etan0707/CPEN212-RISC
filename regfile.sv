@@ -21,6 +21,8 @@ module regfile(data_in,writenum,write,readnum,clk,data_out);
     reg [15:0] R0, R1, R2, R3, R4, R5, R6, R7;
     wire [7:0] decWriteOut, decReadOut;
 
+
+
     //Decodes 3-bit writenum binary value to 8-bit decWriteOut one hot value
     decoder d0 (writenum, decWriteOut);
 

@@ -1,0 +1,607 @@
+m255
+K4
+z2
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+dC:/Users/ellayx/modelsim_ase/win32aloem
+vALU
+Z0 DXx6 sv_std 3 std 0 22 AD7iAPLo6nTIKk<N0eo=D3
+DXx4 work 11 alu_sv_unit 0 22 @zFY9DOezNf>deINbMmTP3
+Z1 VDg1SIo80bB@j0V0VzS_@n1
+r1
+!s85 0
+31
+!i10b 1
+!s100 aaYTkidAZo=aAGVoHSLnG1
+I[LPEOG?]d^:CM9e0]nTDe0
+!s105 alu_sv_unit
+S1
+Z2 dC:/Mac/Home/Documents/211/211_Labs/lab7/ModelSim
+Z3 w1732478484
+Z4 8C:/Mac/Home/Documents/211/211_Labs/lab7/alu.sv
+Z5 FC:/Mac/Home/Documents/211/211_Labs/lab7/alu.sv
+L0 3
+Z6 OV;L;10.5b;63
+Z7 !s108 1732584115.000000
+Z8 !s107 C:/Mac/Home/Documents/211/211_Labs/lab7/alu.sv|
+Z9 !s90 -reportprogress|300|-work|work|-sv|-stats=none|C:/Mac/Home/Documents/211/211_Labs/lab7/alu.sv|
+!i113 1
+Z10 o-work work -sv
+Z11 tCvgOpt 0
+n@a@l@u
+Xalu_sv_unit
+R0
+V@zFY9DOezNf>deINbMmTP3
+r1
+!s85 0
+31
+!i10b 1
+!s100 iSM`Q8To5BX?RXWX8f_Gh3
+I@zFY9DOezNf>deINbMmTP3
+!i103 1
+S1
+R2
+R3
+R4
+R5
+L0 1
+R6
+R7
+R8
+R9
+!i113 1
+R10
+R11
+vcontroller
+R0
+DXx4 work 18 controller_sv_unit 0 22 8@ilIYgf56^o<VnE4S_TX3
+R1
+r1
+!s85 0
+31
+!i10b 1
+!s100 TW9edoibg;g=H3aXLIM_d0
+IdM`CaiWN2UYgFjAiVc8zR0
+!s105 controller_sv_unit
+S1
+R2
+Z12 w1732478487
+Z13 8C:/Mac/Home/Documents/211/211_Labs/lab7/controller.sv
+Z14 FC:/Mac/Home/Documents/211/211_Labs/lab7/controller.sv
+L0 28
+R6
+R7
+Z15 !s107 C:/Mac/Home/Documents/211/211_Labs/lab7/controller.sv|
+Z16 !s90 -reportprogress|300|-work|work|-sv|-stats=none|C:/Mac/Home/Documents/211/211_Labs/lab7/controller.sv|
+!i113 1
+R10
+R11
+Xcontroller_sv_unit
+R0
+V8@ilIYgf56^o<VnE4S_TX3
+r1
+!s85 0
+31
+!i10b 1
+!s100 gVCAA<bN2Z_<]gDWlEMC;2
+I8@ilIYgf56^o<VnE4S_TX3
+!i103 1
+S1
+R2
+R12
+R13
+R14
+L0 1
+R6
+R7
+R15
+R16
+!i113 1
+R10
+R11
+vcontroller_tb
+R0
+DXx4 work 21 controller_tb_sv_unit 0 22 NXMmKoa`2mgeR[d`02RmE3
+R1
+r1
+!s85 0
+31
+!i10b 1
+!s100 k=:hKI=>?AHXF6GO`j]Qz0
+I]NcVU@g?Yj<kW?J0H6<3e3
+!s105 controller_tb_sv_unit
+S1
+R2
+Z17 w1732243430
+Z18 8C:/Mac/Home/Documents/211/211_Labs/lab7/controller_tb.sv
+Z19 FC:/Mac/Home/Documents/211/211_Labs/lab7/controller_tb.sv
+Z20 L0 12
+R6
+Z21 !s108 1732584117.000000
+Z22 !s107 C:/Mac/Home/Documents/211/211_Labs/lab7/controller_tb.sv|
+Z23 !s90 -reportprogress|300|-work|work|-sv|-stats=none|C:/Mac/Home/Documents/211/211_Labs/lab7/controller_tb.sv|
+!i113 1
+R10
+R11
+Xcontroller_tb_sv_unit
+R0
+VNXMmKoa`2mgeR[d`02RmE3
+r1
+!s85 0
+31
+!i10b 1
+!s100 e:kBLl_n]egAh4CB[H=Dl0
+INXMmKoa`2mgeR[d`02RmE3
+!i103 1
+S1
+R2
+R17
+R18
+R19
+L0 1
+R6
+R21
+R22
+R23
+!i113 1
+R10
+R11
+vcpu
+R0
+!s110 1732584118
+!i10b 1
+!s100 dOmWUfn9TCEg]3F<Y>eKW0
+I:MfDd=dW>;J:DK261^=l72
+R1
+Z24 !s105 cpu_sv_unit
+S1
+R2
+Z25 w1732485843
+Z26 8C:/Mac/Home/Documents/211/211_Labs/lab7/cpu.sv
+Z27 FC:/Mac/Home/Documents/211/211_Labs/lab7/cpu.sv
+L0 1
+R6
+r1
+!s85 0
+31
+Z28 !s108 1732584118.000000
+Z29 !s107 C:/Mac/Home/Documents/211/211_Labs/lab7/cpu.sv|
+Z30 !s90 -reportprogress|300|-work|work|-sv|-stats=none|C:/Mac/Home/Documents/211/211_Labs/lab7/cpu.sv|
+!i113 1
+R10
+R11
+vcpu_tb
+R0
+DXx4 work 14 cpu_tb_sv_unit 0 22 QjgG_UkCFogHYh<fkbBm83
+R1
+r1
+!s85 0
+31
+!i10b 1
+!s100 D1mo47k]1LW5jnH9JWVMP0
+I2bNckBk>JU5oYPYH?_g`X1
+!s105 cpu_tb_sv_unit
+S1
+R2
+Z31 w1732504210
+Z32 8C:/Mac/Home/Documents/211/211_Labs/lab7/cpu_tb.sv
+Z33 FC:/Mac/Home/Documents/211/211_Labs/lab7/cpu_tb.sv
+R20
+R6
+Z34 !s108 1732584119.000000
+Z35 !s107 C:/Mac/Home/Documents/211/211_Labs/lab7/cpu_tb.sv|
+Z36 !s90 -reportprogress|300|-work|work|-sv|-stats=none|C:/Mac/Home/Documents/211/211_Labs/lab7/cpu_tb.sv|
+!i113 1
+R10
+R11
+Xcpu_tb_sv_unit
+R0
+VQjgG_UkCFogHYh<fkbBm83
+r1
+!s85 0
+31
+!i10b 1
+!s100 FT5fB2OZSbI1GeIDefi2n2
+IQjgG_UkCFogHYh<fkbBm83
+!i103 1
+S1
+R2
+R31
+R32
+R33
+L0 1
+R6
+R34
+R35
+R36
+!i113 1
+R10
+R11
+vdatapath
+R0
+Z37 !s110 1732584120
+!i10b 1
+!s100 PI1902E4fFJ^zZYNmD7zG2
+IDaSRS@z`UK=2^6D]>A;`D3
+R1
+Z38 !s105 datapath_sv_unit
+S1
+R2
+Z39 w1732478503
+Z40 8C:/Mac/Home/Documents/211/211_Labs/lab7/datapath.sv
+Z41 FC:/Mac/Home/Documents/211/211_Labs/lab7/datapath.sv
+L0 1
+R6
+r1
+!s85 0
+31
+R34
+Z42 !s107 C:/Mac/Home/Documents/211/211_Labs/lab7/datapath.sv|
+Z43 !s90 -reportprogress|300|-work|work|-sv|-stats=none|C:/Mac/Home/Documents/211/211_Labs/lab7/datapath.sv|
+!i113 1
+R10
+R11
+vdatapath_tb
+R0
+R37
+!i10b 1
+!s100 MT@elK2kC@H[lfkXi=91Y1
+Ib^=D@P7bG>2ZLNl^m<@DD2
+R1
+!s105 datapath_tb_sv_unit
+S1
+R2
+w1732496631
+8C:/Mac/Home/Documents/211/211_Labs/lab7/datapath_tb.sv
+FC:/Mac/Home/Documents/211/211_Labs/lab7/datapath_tb.sv
+L0 1
+R6
+r1
+!s85 0
+31
+!s108 1732584120.000000
+!s107 C:/Mac/Home/Documents/211/211_Labs/lab7/datapath_tb.sv|
+!s90 -reportprogress|300|-work|work|-sv|-stats=none|C:/Mac/Home/Documents/211/211_Labs/lab7/datapath_tb.sv|
+!i113 1
+R10
+R11
+vdecoder
+R0
+Z44 DXx4 work 15 regfile_sv_unit 0 22 ?JTcD^UF4CJHfkO=nQ8nI2
+R1
+r1
+!s85 0
+31
+!i10b 1
+!s100 3cOMRnE[Q`STP[5FfWUgX0
+IiVVK>aG5WC^lUa[^h3S[P2
+Z45 !s105 regfile_sv_unit
+S1
+R2
+Z46 w1732478520
+Z47 8C:/Mac/Home/Documents/211/211_Labs/lab7/regfile.sv
+Z48 FC:/Mac/Home/Documents/211/211_Labs/lab7/regfile.sv
+L0 73
+R6
+Z49 !s108 1732584122.000000
+Z50 !s107 C:/Mac/Home/Documents/211/211_Labs/lab7/regfile.sv|
+Z51 !s90 -reportprogress|300|-work|work|-sv|-stats=none|C:/Mac/Home/Documents/211/211_Labs/lab7/regfile.sv|
+!i113 1
+R10
+R11
+vinstruction
+R0
+Z52 !s110 1732584121
+!i10b 1
+!s100 Z0UgKh`akh;oM66M?bSYi2
+IcG?7gJE_<A2omecEkl0nT3
+R1
+!s105 instruction_sv_unit
+S1
+R2
+w1732478509
+8C:/Mac/Home/Documents/211/211_Labs/lab7/instruction.sv
+FC:/Mac/Home/Documents/211/211_Labs/lab7/instruction.sv
+L0 1
+R6
+r1
+!s85 0
+31
+Z53 !s108 1732584121.000000
+!s107 C:/Mac/Home/Documents/211/211_Labs/lab7/instruction.sv|
+!s90 -reportprogress|300|-work|work|-sv|-stats=none|C:/Mac/Home/Documents/211/211_Labs/lab7/instruction.sv|
+!i113 1
+R10
+R11
+vlab7_check_tb
+R0
+R52
+!i10b 1
+!s100 ZdNZdd1jk7jB9aioPKb=70
+IF1<Wo4fi1z>I_bUMhXT;f2
+R1
+!s105 lab7_autograder_check_sv_unit
+S1
+R2
+w1732423098
+8C:/Mac/Home/Documents/211/211_Labs/lab7/lab7_autograder_check.sv
+FC:/Mac/Home/Documents/211/211_Labs/lab7/lab7_autograder_check.sv
+L0 7
+R6
+r1
+!s85 0
+31
+R53
+!s107 C:/Mac/Home/Documents/211/211_Labs/lab7/lab7_autograder_check.sv|
+!s90 -reportprogress|300|-work|work|-sv|-stats=none|C:/Mac/Home/Documents/211/211_Labs/lab7/lab7_autograder_check.sv|
+!i113 1
+R10
+R11
+vlab7_top
+R0
+R52
+!i10b 1
+!s100 WeV;]nK5Gk8T[ioJQV[I?3
+IoN2@nVGYE?FQOBU<b2Nm:0
+R1
+!s105 lab7_top_sv_unit
+S1
+R2
+w1732478513
+8C:/Mac/Home/Documents/211/211_Labs/lab7/lab7_top.sv
+FC:/Mac/Home/Documents/211/211_Labs/lab7/lab7_top.sv
+L0 5
+R6
+r1
+!s85 0
+31
+R53
+!s107 C:/Mac/Home/Documents/211/211_Labs/lab7/lab7_top.sv|
+!s90 -reportprogress|300|-work|work|-sv|-stats=none|C:/Mac/Home/Documents/211/211_Labs/lab7/lab7_top.sv|
+!i113 1
+R10
+R11
+vlab7_top_tb
+R0
+Z54 DXx4 work 19 lab7_top_tb_sv_unit 0 22 M:=zYlJkQF<MNflXY^TC=2
+R1
+r1
+!s85 0
+31
+!i10b 1
+!s100 0lRhAkK=ORTaaDnEDhWTY3
+I^Mf9K`9l;4_SUV74I>h7G1
+Z55 !s105 lab7_top_tb_sv_unit
+S1
+R2
+Z56 w1732583190
+Z57 8C:/Mac/Home/Documents/211/211_Labs/lab7/lab7_top_tb.sv
+Z58 FC:/Mac/Home/Documents/211/211_Labs/lab7/lab7_top_tb.sv
+L0 22
+R6
+R49
+Z59 !s107 C:/Mac/Home/Documents/211/211_Labs/lab7/lab7_top_tb.sv|
+Z60 !s90 -reportprogress|300|-work|work|-sv|-stats=none|C:/Mac/Home/Documents/211/211_Labs/lab7/lab7_top_tb.sv|
+!i113 1
+R10
+R11
+vlab7_top_tb2
+R0
+R54
+R1
+r1
+!s85 0
+31
+!i10b 1
+!s100 9ZMlngKi:l:S:LM;[Nmn61
+IgBPe_Y>aSeljGBIX^o]3b2
+R55
+S1
+R2
+R56
+R57
+R58
+L0 82
+R6
+R49
+R59
+R60
+!i113 1
+R10
+R11
+Xlab7_top_tb_sv_unit
+R0
+VM:=zYlJkQF<MNflXY^TC=2
+r1
+!s85 0
+31
+!i10b 1
+!s100 5ME5LS]6YW19MkAGf=A>F0
+IM:=zYlJkQF<MNflXY^TC=2
+!i103 1
+S1
+R2
+R56
+R57
+R58
+L0 1
+R6
+R49
+R59
+R60
+!i113 1
+R10
+R11
+vloadEnable
+R0
+R37
+!i10b 1
+!s100 <aF1;XjQ4:];z4e`^RSc^2
+IBKEA@b3m?U<@oXLHlgAQ20
+R1
+R38
+S1
+R2
+R39
+R40
+R41
+L0 43
+R6
+r1
+!s85 0
+31
+R34
+R42
+R43
+!i113 1
+R10
+R11
+nload@enable
+vloadEnable2
+R0
+!s110 1732584119
+!i10b 1
+!s100 2_CJeUR3FzO]OP6i9kFm00
+ISbl_CbeVTkVWOjh?956=;3
+R1
+R24
+S1
+R2
+R25
+R26
+R27
+L0 54
+R6
+r1
+!s85 0
+31
+R28
+R29
+R30
+!i113 1
+R10
+R11
+nload@enable2
+vRAM
+R0
+!s110 1732584122
+!i10b 1
+!s100 UI>DQli3gIbFeiQ1^fbPa1
+I<CO[FNP_kc1CR[N>f9AXN0
+R1
+!s105 ram_sv_unit
+S1
+R2
+w1732478517
+8C:/Mac/Home/Documents/211/211_Labs/lab7/ram.sv
+FC:/Mac/Home/Documents/211/211_Labs/lab7/ram.sv
+L0 3
+R6
+r1
+!s85 0
+31
+R49
+!s107 C:/Mac/Home/Documents/211/211_Labs/lab7/ram.sv|
+!s90 -reportprogress|300|-work|work|-sv|-stats=none|C:/Mac/Home/Documents/211/211_Labs/lab7/ram.sv|
+!i113 1
+R10
+R11
+n@r@a@m
+vregfile
+R0
+R44
+R1
+r1
+!s85 0
+31
+!i10b 1
+!s100 UCQN[fzZhDF_3iiP@0lih2
+I^BbMVB]N=LK_f^SVm]gSn0
+R45
+S1
+R2
+R46
+R47
+R48
+L0 13
+R6
+R49
+R50
+R51
+!i113 1
+R10
+R11
+Xregfile_sv_unit
+R0
+V?JTcD^UF4CJHfkO=nQ8nI2
+r1
+!s85 0
+31
+!i10b 1
+!s100 Yc1CgMmQZ]cR;aF9z`J=D1
+I?JTcD^UF4CJHfkO=nQ8nI2
+!i103 1
+S1
+R2
+R46
+R47
+R48
+L0 2
+R6
+R49
+R50
+R51
+!i113 1
+R10
+R11
+vshifter
+R0
+DXx4 work 15 shifter_sv_unit 0 22 mET50YZ^k]QjNlB2d6KjY1
+R1
+r1
+!s85 0
+31
+!i10b 1
+!s100 n=Y7U]cf^aJnaFHi2eJ5@1
+In]k:0A_d9z;2gNRY506ko0
+!s105 shifter_sv_unit
+S1
+R2
+Z61 w1732478523
+Z62 8C:/Mac/Home/Documents/211/211_Labs/lab7/shifter.sv
+Z63 FC:/Mac/Home/Documents/211/211_Labs/lab7/shifter.sv
+L0 3
+R6
+Z64 !s108 1732584114.000000
+Z65 !s107 C:/Mac/Home/Documents/211/211_Labs/lab7/shifter.sv|
+Z66 !s90 -reportprogress|300|-work|work|-sv|-stats=none|C:/Mac/Home/Documents/211/211_Labs/lab7/shifter.sv|
+!i113 1
+R10
+R11
+Xshifter_sv_unit
+R0
+VmET50YZ^k]QjNlB2d6KjY1
+r1
+!s85 0
+31
+!i10b 1
+!s100 4D?OZ<TAUdCLcQ@gb`ddR2
+ImET50YZ^k]QjNlB2d6KjY1
+!i103 1
+S1
+R2
+R61
+R62
+R63
+L0 1
+R6
+R64
+R65
+R66
+!i113 1
+R10
+R11

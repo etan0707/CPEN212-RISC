@@ -32,12 +32,13 @@ module datapath(clk, readnum, vsel, loada, loadb, shift, asel, bsel, ALUop, load
         endcase
     end
 
-    assign Ain = (asel) ? {16{1'b0}} : LEA_out;
-    assign  Bin = (bsel) ? sximm5 : sout;
+    
+    assign Ain = (asel) ? {16{1'b0}} : LEA_out; //asel mutliplexer
+    assign  Bin = (bsel) ? sximm5 : sout; //bsel multiplexer
 
-    assign Z = Z_out[2];
-    assign V = Z_out[1];
-    assign N = Z_out[0];
+    assign Z = Z_out[2]; // Z bit of status output
+    assign V = Z_out[1]; // V bit of status output
+    assign N = Z_out[0]; // N bit of status output
 endmodule
 
 module loadEnable(in, load, clk, out);

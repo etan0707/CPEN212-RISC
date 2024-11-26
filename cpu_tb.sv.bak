@@ -1,0 +1,158 @@
+typedef enum bit[2:0] { 
+    REG0,
+    REG1,
+    REG2,
+    REG3,
+    REG4,
+    REG5,
+    REG6,
+    REG7
+ } registers;
+
+module cpu_tb();
+
+    reg clk, reset, err;
+    wire [15:0] mem_addr, write_data;
+    wire[1:0] mem_cmd;
+    reg[15:0] read_data;
+ 
+    cpu DUT (clk,reset, mem_cmd, mem_addr, read_data, write_data ); 
+
+    // task check;
+    //     input[2:0] exp_reg; // register 
+        
+    //     case (exp_reg)
+    //     REG0 : begin
+    //         if (cpu_tb.DUT.DP.REGFILE.R0 !== exp_value) begin
+    //             $display("Wrong value in R0: %d, expected: %d",cpu_tb.DUT.DP.REGFILE.R0, exp_value );
+    //             err = 1'b1;
+    //         end
+    //     end
+    //     REG1 : begin
+    //         if (cpu_tb.DUT.DP.REGFILE.R1 !== exp_value) begin
+    //             $display("Wrong value in R1: %d, expected: %d",cpu_tb.DUT.DP.REGFILE.R1, exp_value );
+    //             err = 1'b1;
+    //         end
+
+    //     end
+    //     REG2 : begin
+    //         if (cpu_tb.DUT.DP.REGFILE.R2 !== exp_value) begin
+    //             $display("Wrong value in R2: %d, expected: %d",cpu_tb.DUT.DP.REGFILE.R2, exp_value );
+    //             err = 1'b1;
+    //         end
+
+    //     end
+    //     REG3 : begin
+    //         if (cpu_tb.DUT.DP.REGFILE.R3 !== exp_value) begin
+    //             $display("Wrong value in R3: %d, expected: %d",cpu_tb.DUT.DP.REGFILE.R3, exp_value );
+    //             err = 1'b1;
+    //         end
+
+    //     end
+    //     REG4 : begin
+    //         if (cpu_tb.DUT.DP.REGFILE.R4 !== exp_value) begin
+    //             $display("Wrong value in R4: %d, expected: %d",cpu_tb.DUT.DP.REGFILE.R4, exp_value );
+    //             err = 1'b1;
+
+    //         end
+    //     end
+    //     REG5 : begin
+    //         if (cpu_tb.DUT.DP.REGFILE.R5 !== exp_value) begin
+    //             $display("Wrong value in R5: %d, expected: %d",cpu_tb.DUT.DP.REGFILE.R5, exp_value );
+    //             err = 1'b1;
+    //         end
+    //     end
+    //     REG6 : begin
+    //         if (cpu_tb.DUT.DP.REGFILE.R6 !== exp_value) begin
+    //             $display("Wrong value in R6: %d, expected: %d",cpu_tb.DUT.DP.REGFILE.R6, exp_value );
+    //             err = 1'b1;
+
+    //         end
+    //     end
+    //     REG7 : begin
+    //         if (cpu_tb.DUT.DP.REGFILE.R7 !== exp_value) begin
+    //             $display("Wrong value in R7: %d, expected: %d",cpu_tb.DUT.DP.REGFILE.R7, exp_value );
+    //             err = 1'b1;
+    //         end
+    //     end
+    //     endcase
+    // endtask
+        
+        
+
+    initial begin
+        clk = 1'b0;
+        #5;
+        forever begin
+            clk = 1'b1;
+            #5;
+            clk = 1'b0;
+            #5;
+        end
+    end
+
+    initial begin
+        err = 0;
+        reset = 1;  read_data = 16'b0;
+        #10;
+        reset = 0; 
+        #10;
+
+// PC        Binary                             Instruction                             
+// 00        1101000000000101                   MOV R0,X                                
+// 01        0110000000100000                   LDR R1,[R0]                             
+// 02        1101001000000110                   MOV R2,Y                                
+// 03        1000001000100000                   STR R1,[R2]                             
+// 04        1110000000000000                   HALT        
+
+    @(negedge clk); // wait until next falling edge of clock
+
+    reset = 1'b0; // reset de-asserted, PC still undefined if as in Figure 4
+
+    #10; // waiting for RST state to cause reset of PC
+
+    // NOTE: your program counter register output should be called PC and be inside a module with instance name CPU
+    if (DUT.PC !== 9'b0) begin err = 1; $display("FAILED: PC is not reset to zero."); $stop; end
+
+    read_data = 16'b1101000000000101;
+    @(posedge DUT.PC or negedge DUT.PC);  // wait here until PC changes; autograder expects PC set to 1 *before* executing MOV R0, X
+
+    if (DUT.PC !== 9'h1) begin err = 1; $display("FAILED: PC should be 1."); $stop; end
+
+    read_data = 16'b0110000000100000;
+    @(posedge DUT.PC or negedge DUT.PC);  // wait here until PC changes; autograder expects PC set to 2 *after* executing MOV R0, X
+
+    if (DUT.PC !== 9'h2) begin err = 1; $display("FAILED: PC should be 2."); $stop; end
+    if (DUT.DP.REGFILE.R0 !== 16'h5) begin err = 1; $display("FAILED: R0 should be 5."); $stop; end  // because MOV R0, X should have occurred
+
+    read_data = 16'b1101001000000110;
+    @(posedge write_data or negedge write_data);
+    #5;
+    read_data = 16'b1010101111001101;
+    @(posedge DUT.PC or negedge DUT.PC);  // wait here until PC changes; autograder expects PC set to 3 *after* executing LDR R1, [R0]
+
+    if (DUT.PC !== 9'h3) begin err = 1; $display("FAILED: PC should be 3."); $stop; end
+    if (DUT.DP.REGFILE.R1 !== 16'hABCD) begin err = 1; $display("FAILED: R1 should be 0xABCD. Looks like your LDR isn't working. R1 = %d", DUT.DP.REGFILE.R1); $stop; end
+
+    read_data = 16'b1000001000100000;
+    @(posedge DUT.PC or negedge DUT.PC);  // wait here until PC changes; autograder expects PC set to 4 *after* executing MOV R2, Y
+
+    if (DUT.PC !== 9'h4) begin err = 1; $display("FAILED: PC should be 4."); $stop; end
+    if (DUT.DP.REGFILE.R2 !== 16'h6) begin err = 1; $display("FAILED: R2 should be 6. R2 = %d", DUT.DP.REGFILE.R2); $stop; end
+
+    read_data = 16'b1110000000000000;
+    @(posedge DUT.PC or negedge DUT.PC);  // wait here until PC changes; autograder expects PC set to 5 *after* executing STR R1, [R2]
+   
+    if (DUT.PC !== 9'h5) begin err = 1; $display("FAILED: PC should be 5."); $stop; end
+
+    // NOTE: if HALT is working, PC won't change again...
+   
+    if (err) $display("******FAILED******");
+    else $display("*******PASSED*******");
+    $stop;
+        
+    end
+
+
+
+endmodule

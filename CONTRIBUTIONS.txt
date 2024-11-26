@@ -1,0 +1,7 @@
+Done together:
+- implemented stage 1 changes (RAM module, program counter)
+- created states for LDR and STR instructions
+- implemented stage 2 changes (data address, writing to RAM)
+- implemented stage 3 changes (I/O with de1)
+- created lab_7_top testbench
+- debug, compile, synthesize on ModelSim & Quartus

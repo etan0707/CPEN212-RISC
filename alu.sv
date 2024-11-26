@@ -24,7 +24,7 @@ module ALU(Ain,Bin,ALUop,out,status);
             status[2] = 0;
 
         //V
-        if ((Ain[15] == Bin[15])) begin
+        if ((Ain[15] != Bin[15])) begin
             if (out[15] != Ain[15])
                 status[1] = 1;
             else

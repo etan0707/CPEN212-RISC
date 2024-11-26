@@ -10,7 +10,7 @@ If using Linux, type "make".
 
 If using Mac OS X install Xcode and ensure you have gcc, bison, and lex
 installed and then open Terminal and change directory to the folder contining
-this file and then type "make".
+this file and then type "make".l
 
 If using Windows install cygwin using the instructions in cygwinlab7.pdf.
 Then, run Cygwin by clicking on the cygwin icon.  If installed correctly,

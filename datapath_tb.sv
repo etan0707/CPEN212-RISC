@@ -8,7 +8,6 @@ module datapath_tb();
     wire[15:0] datapath_out;
     wire N, V, Z;
 
-    assign mdata = {16{1'b0}};
     assign pc = {16{1'b0}};
     
     datapath DUT (clk, readnum, vsel, loada, loadb, shift, asel, bsel, ALUop, loadc, loads, writenum, write, mdata, sximm8, sximm5, pc, c, N, V, Z, datapath_out);
@@ -287,6 +286,34 @@ module datapath_tb();
             $display("Wrong value in R7: %d, expected: %d",datapath_tb.DUT.REGFILE.R7, 16'b1111111111111101);
                 err = 1'b1;
         end
+
+
+        //LAB 7 ADDITIONS:
+
+        mdata = 16'h1;
+        writenum = 3'b111;
+
+        #10;
+
+        vsel = 00; write = 1;
+
+        #10;
+        $display("Writing to reg from mdata");
+        if (datapath_tb.DUT.REGFILE.R7 !== 16'h1) begin
+            $display("Wrong value in R7: %d, expected: %d",datapath_tb.DUT.REGFILE.R7, 16'h1);
+                err = 1'b1;
+        end
+
+        readnum = 3'b111;
+        loada = 1;
+        #10;
+        ALUop = 2'b00;
+        bsel = 1;
+        loadc = 1;
+        sximm5 = 16'd5;
+
+        #10; $display("Adding <#imm5>");
+        if (datapath_out !== 16'd6) begin $display("Wrong output: %d, expected:", datapath_out, 16'd6); err = 1; end
 
 
         if (err) $display("======FAILED=======");
